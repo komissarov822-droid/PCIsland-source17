@@ -1,0 +1,4 @@
+PC Island v22
+
+- The island no longer moves down while someone talks.
+- TeamSpeak: join, leave, disconnect, kick and ban notices for your channel (plugin 1.1).
